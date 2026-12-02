@@ -1,11 +1,11 @@
-﻿# AC2_2_Pedra_Sanchez_Marin
+# AC2_2_Pedra_Sanchez_Marin
 # Práctica 3: Método de Monte Carlo
 
 Estimación del **área del círculo** y del **número π** con el método de Monte Carlo, en Python.
 
 **Asignatura:** Fundamentos de la Ingeniería
 
-**Grupo B:** Roger Pedra, Iker Sánchez y Bernat Marín
+**Grupo B:** Roger Pedra Vilalta, Iker Sánchez Prieto y Bernat Marín López
 
 ---
 
@@ -54,9 +54,9 @@ Error relativo = error absoluto / teórico · 100 %
 
 | Módulo | Responsable |
 |---|---|
-| `config.py`, `entrada.py`, `simulacion.py` | Bernat Marín |
-| `calculos.py`, `salida.py` | Iker Sánchez |
-| `graficas.py`, `main.py`, notebook | Roger Pedra |
+| `config.py`, `entrada.py`, `simulacion.py` | Bernat Marín López |
+| `calculos.py`, `salida.py` | Iker Sánchez Prieto |
+| `graficas.py`, `main.py`, notebook | Roger Pedra Vilalta |
 
 ## Cómo ejecutarlo
 

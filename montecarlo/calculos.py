@@ -1,13 +1,14 @@
 # Grupo: B
-# Integrantes: Roger Pedra, Iker Sánchez y Bernat Marín
+# Integrantes: Roger Pedra Vilalta, Iker Sánchez Prieto y Bernat Marín López
 
-# Práctica 3: Método de Monte Carlo
+# Práctica 3: Método de Monte Carlo y Simulación Computacional
 # Asignatura: Fundamentos de la Ingeniería
+# Escola Universitària d'Informàtica "Tomàs Cerdà"
 
 
 
 # Módulo: calculos.py
-# Responsable: Iker Sánchez
+# Responsable: Iker Sánchez Prieto
 # Descripción: a partir del conteo de puntos estima pi y el área del círculo,
 # calcula los errores respecto a los valores teóricos y mide el tiempo.
 

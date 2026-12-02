@@ -1,13 +1,14 @@
 # Grupo: B
-# Integrantes: Roger Pedra, Iker Sánchez y Bernat Marín
+# Integrantes: Roger Pedra Vilalta, Iker Sánchez Prieto y Bernat Marín López
 
-# Práctica 3: Método de Monte Carlo
+# Práctica 3: Método de Monte Carlo y Simulación Computacional
 # Asignatura: Fundamentos de la Ingeniería
+# Escola Universitària d'Informàtica "Tomàs Cerdà"
 
 
 
 # Módulo: salida.py
-# Responsable: Iker Sánchez
+# Responsable: Iker Sánchez Prieto
 # Descripción: muestra los resultados por pantalla en forma de tabla y los
 # guarda en un archivo JSON para poder usarlos en el informe.
 

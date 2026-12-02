@@ -1,13 +1,14 @@
 # Grupo: B
-# Integrantes: Roger Pedra, Iker Sánchez y Bernat Marín
+# Integrantes: Roger Pedra Vilalta, Iker Sánchez Prieto y Bernat Marín López
 
-# Práctica 3: Método de Monte Carlo
+# Práctica 3: Método de Monte Carlo y Simulación Computacional
 # Asignatura: Fundamentos de la Ingeniería
+# Escola Universitària d'Informàtica "Tomàs Cerdà"
 
 
 
-# Archivo: main.py
-# Responsable: Roger Pedra
+# Módulo: main.py
+# Responsable: Roger Pedra Vilalta
 # Descripción: programa principal. Une los módulos del paquete montecarlo:
 #   entrada -> simulación y cálculos -> salida -> gráficas
 

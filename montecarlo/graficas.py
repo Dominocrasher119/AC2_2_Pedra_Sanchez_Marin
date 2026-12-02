@@ -1,13 +1,14 @@
 # Grupo: B
-# Integrantes: Roger Pedra, Iker Sánchez y Bernat Marín
+# Integrantes: Roger Pedra Vilalta, Iker Sánchez Prieto y Bernat Marín López
 
-# Práctica 3: Método de Monte Carlo
+# Práctica 3: Método de Monte Carlo y Simulación Computacional
 # Asignatura: Fundamentos de la Ingeniería
+# Escola Universitària d'Informàtica "Tomàs Cerdà"
 
 
 
 # Módulo: graficas.py
-# Responsable: Roger Pedra
+# Responsable: Roger Pedra Vilalta
 # Descripción: genera las gráficas de resultados con matplotlib:
 #   - dispersión de puntos dentro/fuera del círculo
 #   - error relativo frente a N y tiempo de ejecución frente a N
